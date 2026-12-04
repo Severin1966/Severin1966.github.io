@@ -1,0 +1,85 @@
+.division.woodcraft { max-width: 1280px; }
+
+.woodcraft .division-intro {
+  padding-block: clamp(24px, 4vw, 42px) 20px;
+}
+
+.woodcraft .division-logo { width: min(100%, 340px); }
+
+.woodcraft .woodcraft-gallery { padding-top: 16px; }
+.woodcraft-gallery h2 { margin: 0 0 24px; }
+
+.woodcraft-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(min(100%, 270px), 1fr));
+  align-items: start;
+  gap: clamp(14px, 2vw, 24px);
+}
+
+.woodcraft-project { padding: clamp(10px, 1.5vw, 16px); }
+.woodcraft-project h3 { font-size: clamp(21px, 2.3vw, 26px); }
+
+.woodcraft-photos {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 8px;
+}
+
+.woodcraft-photo {
+  display: block;
+  border-radius: 4px;
+  overflow: hidden;
+  background: var(--cream);
+  cursor: zoom-in;
+}
+
+.woodcraft-photo:first-child,
+.woodcraft-photo:last-child:nth-child(even) { grid-column: 1 / -1; }
+
+.woodcraft-photo img {
+  display: block;
+  width: 100%;
+  aspect-ratio: 4 / 3;
+  object-fit: cover;
+}
+
+.woodcraft-photo:focus-visible { outline-offset: -4px; }
+.woodcraft .woodcraft-back { margin-top: 32px; }
+
+.woodcraft-viewer {
+  width: min(960px, calc(100% - 24px));
+  max-width: none;
+  max-height: calc(100dvh - 24px);
+  margin: auto;
+  padding: clamp(8px, 2vw, 18px);
+  border: 1px solid var(--gold);
+  border-radius: 8px;
+  background: var(--ink);
+  color: var(--cream);
+}
+
+.woodcraft-viewer::backdrop { background: #101a16e8; }
+html:has(.woodcraft-viewer[open]) { overflow: hidden; }
+
+.woodcraft-viewer-body { display: grid; gap: 8px; }
+.woodcraft-viewer button { min-height: 44px; }
+.woodcraft-close { justify-self: end; }
+
+.woodcraft-large {
+  display: block;
+  width: 100%;
+  height: min(680px, calc(100dvh - 190px));
+  min-height: 64px;
+  object-fit: contain;
+}
+
+.woodcraft-viewer #photo-caption { margin: 0; }
+
+.woodcraft-controls {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: clamp(6px, 3vw, 22px);
+}
+
+.woodcraft-count { min-width: 3.5ch; font-variant-numeric: tabular-nums; }
