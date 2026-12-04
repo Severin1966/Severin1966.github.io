@@ -1,1 +1,18 @@
-<!doctype html><html lang="sl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Povabilo / Invitation — Sevy Studio</title><link rel="stylesheet" href="style.css"></head><body><header><a class="brand" href="index.html">SEVY <small>STUDIO</small></a><a href="index.html">Domov / Home</a></header><main class="legal"><h1>Povabilo v Moja Kmetija</h1><p>Odprite aplikacijo in uporabite ročni vnos kode povabila. Če aplikacije še nimate, potrebujete dostop do internega preizkušanja.</p><a class="button" href="https://play.google.com/store/apps/details?id=si.kmetija.app">Google Play</a><p>Preverjene povezave Android App Links še niso aktivirane.</p><h2>English</h2><p>Open the app and enter your invitation code manually. Internal testing access is required. Verified App Links are not active yet.</p></main><footer>© 2026 Sevy Studio</footer></body></html>
+<!doctype html><html lang="sl"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="referrer" content="no-referrer"><title>Povabilo / Invitation — Sevy Studio</title><link rel="stylesheet" href="style.css"></head><body><header><a class="brand" href="index.html">SEVY <small>STUDIO</small></a><a href="index.html">Domov / Home</a></header><main class="legal"><h1>Povabilo v Moja Kmetija</h1><p>Odprite aplikacijo in uporabite ročni vnos kode povabila. Če aplikacije še nimate, potrebujete dostop do internega preizkušanja.</p><a class="button" href="https://play.google.com/store/apps/details?id=si.kmetija.app">Google Play</a><p>Če se aplikacija ne odpre, kopirajte kodo spodaj in jo vnesite ročno.</p><div id="codeBox" hidden><label for="code">Koda povabila</label><input id="code" readonly size="36" autocomplete="off"><button class="button" type="button" id="copy">Kopiraj</button> <span id="status" role="status"></span></div>
+<h2>English</h2><p>Open the app and enter your invitation code manually. Internal testing access is required. If the app does not open, copy the invitation code above and enter it manually.</p></main><footer>© 2026 Sevy Studio</footer><script>
+const code = new URLSearchParams(location.hash.slice(1)).get('token');
+if (/^[a-f0-9]{8}(?:-[a-f0-9]{4}){3}-[a-f0-9]{12}$/i.test(code || '')) {
+  const field = document.getElementById('code');
+  field.value = code;
+  document.getElementById('codeBox').hidden = false;
+  document.getElementById('copy').addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(code);
+      document.getElementById('status').textContent = 'Koda je kopirana.';
+    } catch {
+      field.select();
+      document.getElementById('status').textContent = 'Kopiraj označeno kodo.';
+    }
+  });
+}
+</script></body></html>
