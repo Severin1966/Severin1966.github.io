@@ -1,0 +1,16 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "si.kmetija.app",
+      "sha256_cert_fingerprints": [
+        "32:B1:F3:34:B0:EB:3C:05:CE:16:46:61:4A:F3:FC:90:D3:58:BF:C1:57:94:CD:2B:25:7C:54:64:0D:8D:E6:CD",
+        "B1:FC:36:50:CA:1B:90:F9:B6:DD:F1:76:EC:B6:8E:1D:F5:45:A1:FE:60:CD:FA:DF:32:2B:6C:67:2C:21:48:39",
+        "4E:3B:81:B6:F9:5A:9A:71:DC:9F:07:9C:D6:F2:B0:21:79:AD:EB:C2:03:C0:0A:0E:7E:C4:EE:6D:CC:60:75:C5"
+      ]
+    }
+  }
+]
