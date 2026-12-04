@@ -1,0 +1,1 @@
+const nodes=[...document.querySelectorAll('[data-en]')];nodes.forEach(n=>n.dataset.sl=n.textContent);let en=false;document.getElementById('lang')?.addEventListener('click',()=>{en=!en;document.documentElement.lang=en?'en':'sl';nodes.forEach(n=>n.textContent=en?n.dataset.en:n.dataset.sl);document.getElementById('lang').textContent=en?'SI':'EN'});
