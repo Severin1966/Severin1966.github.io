@@ -1,0 +1,83 @@
+.app-showcase.hero { padding: clamp(24px, 4vw, 56px) 5vw; }
+
+.app-hero-layout {
+  max-width: 1080px;
+  margin-inline: auto;
+  display: grid;
+  align-items: center;
+  grid-template-columns: minmax(0, 1fr) minmax(0, 0.9fr);
+  gap: clamp(20px, 5vw, 64px);
+}
+
+.app-hero-copy { text-align: left; }
+.app-hero-copy h1 { font-size: clamp(36px, 5vw, 64px); }
+.app-hero-copy p { margin: 0 0 12px; }
+
+.app-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+  margin-block: 18px 12px;
+}
+
+.app-actions .button { margin: 0; }
+
+.app-hero-shots {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  justify-content: center;
+  gap: clamp(10px, 2vw, 22px);
+}
+
+.app-shot { margin: 0; text-align: center; }
+.app-shot-link {
+  display: block;
+  width: min(100%, 180px);
+  margin-inline: auto;
+  border: 1px solid var(--gold);
+  border-radius: 12px;
+  overflow: hidden;
+  cursor: zoom-in;
+}
+
+.app-shot-link img { display: block; width: 100%; height: auto; }
+.app-shot figcaption { margin-top: 6px; font-size: 0.875rem; }
+
+.app-features .app-feature-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: stretch;
+}
+
+.app-feature.content { padding: clamp(14px, 2.5vw, 24px); }
+.app-feature-with-shot {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) minmax(86px, 42%);
+  gap: clamp(12px, 2vw, 22px);
+  align-items: center;
+}
+.app-feature .app-shot-link { width: min(100%, 145px); }
+
+.app-shot-dialog {
+  width: min(520px, calc(100% - 24px));
+  max-width: none;
+  max-height: calc(100dvh - 24px);
+  padding: 10px;
+  border: 1px solid var(--gold);
+  border-radius: 8px;
+  background: var(--ink);
+  color: var(--cream);
+  text-align: center;
+}
+
+.app-shot-dialog::backdrop { background: #101a16e8; }
+html:has(.app-shot-dialog[open]) { overflow: hidden; }
+.app-shot-close { display: block; min-height: 44px; margin: 0 0 8px auto; }
+.app-shot-large { display: block; width: 100%; height: min(740px, calc(100dvh - 142px)); object-fit: contain; }
+#app-shot-caption { margin: 6px 0 0; }
+
+@media (max-width: 700px) {
+  .app-hero-layout, .app-features .app-feature-grid { grid-template-columns: 1fr; }
+  .app-hero-copy { text-align: center; }
+  .app-actions { justify-content: center; }
+  .app-hero-shots { width: min(100%, 380px); margin-inline: auto; }
+}
