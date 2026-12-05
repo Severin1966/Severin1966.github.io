@@ -84,7 +84,11 @@ html:has(.woodcraft-viewer[open]) { overflow: hidden; }
 
 .woodcraft-count { min-width: 3.5ch; font-variant-numeric: tabular-nums; }
 
-.creative-gallery .woodcraft-photo img{object-fit:contain;background:#e8e2d6}
+.creative-gallery .woodcraft-photo { aspect-ratio: 4 / 3; min-width: 0; }
+.creative-gallery .woodcraft-photo img {
+  width: 100%;
+  height: 100%;
+  aspect-ratio: auto;
+  object-fit: cover;
+}
 .leather-gallery .woodcraft-grid{max-width:790px;margin:auto}
-.leather-gallery .woodcraft-photos{grid-template-columns:repeat(2,minmax(0,1fr))}
-.leather-gallery .woodcraft-photo:first-child img{aspect-ratio:3/2}
