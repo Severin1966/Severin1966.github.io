@@ -7,3 +7,11 @@ header{position:sticky;top:0;z-index:20}footer{position:fixed;bottom:0;left:0;ri
 .feature-grid{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:18px}.feature-grid h3{font-size:24px}.app-hero h2{color:#d1bb94;font-size:clamp(23px,3vw,36px);margin:12px 0}.app-hero{padding:42px 20px}.hero .app-button{display:inline-block;margin-top:18px}.app-hero p+p{margin-top:12px}.legal h1{font-size:clamp(32px,5vw,52px)}@media(max-width:850px){.feature-grid{grid-template-columns:repeat(2,minmax(0,1fr))}}@media(max-width:550px){.feature-grid{grid-template-columns:1fr}footer{position:static}body{padding-bottom:0}html{scroll-padding-bottom:0}.app-hero{padding:32px 18px}}
 
 .division-card{transition:transform .18s ease,box-shadow .18s ease}.card-link{display:block;height:100%;text-decoration:none}.card-link:focus-visible{outline-offset:-4px}.division-card:hover,.division-card:focus-within{transform:translateY(-3px);box-shadow:0 8px 24px #25393020}.card-more{font-size:14px;font-weight:600;text-decoration:underline;text-underline-offset:4px}.division{max-width:900px;margin:auto;text-align:center}.division .division-intro{padding:42px 24px 65px}.division-logo{display:block;width:min(100%,440px);margin:0 auto 20px}.division h1{font-size:clamp(32px,5vw,52px);margin:12px 0 24px}.division p{max-width:660px;margin:18px auto}.gallery-note{border-top:1px solid #b39d73;padding-top:24px;color:#665d4d;font-style:italic}.division .button{margin:12px auto}@media(prefers-reduced-motion:reduce){.division-card{transition:none}.division-card:hover{transform:none}}
+
+/* Wordmark and compact overview, shared across the studio. */
+.brand img{display:block;width:116px;height:40px}
+.hero .logo{display:block;width:min(72%,320px);margin:12px auto 8px}
+.art.software img{object-fit:contain;background:#283a34}
+.art.leather img{object-position:center 42%}
+@media(min-width:1000px){.hero .logo{width:250px;margin:0 auto}.hero h1{font-size:clamp(28px,3vw,43px)}}
+@media(max-width:550px){footer{position:fixed;bottom:0}body{padding-bottom:68px}html{scroll-padding-bottom:68px}}
